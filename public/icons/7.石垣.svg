@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51.67 53.55">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: HiraKakuStd-W8-83pv-RKSJ-H, 'Hiragino Kaku Gothic Std';
+        font-size: 12px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: #231815;
+      }
+
+      .cls-2 {
+        stroke: #fff;
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <text class="cls-1" transform="translate(15.25 45.29) scale(.89 1)"><tspan x="0" y="0">石垣</tspan></text>
+  <g>
+    <rect class="cls-2" x="20.35" y="21.2" width="9.78" height="7.18" rx="1.97" ry="1.97"/>
+    <rect class="cls-2" x="23.26" y="13.75" width="10.55" height="7.46" rx="1.97" ry="1.97"/>
+    <rect class="cls-2" x="30.13" y="21.2" width="10.07" height="7.54" rx="1.97" ry="1.97"/>
+    <rect class="cls-2" x="33.81" y="12.2" width="6.39" height="9.01" rx="1.97" ry="1.97"/>
+    <rect class="cls-2" x="11.95" y="21.2" width="8.4" height="8.68" rx="1.97" ry="1.97"/>
+    <rect class="cls-2" x="11.95" y="11.71" width="11.31" height="9.5" rx="1.97" ry="1.97"/>
+    <rect class="cls-2" x="23.26" y="6.12" width="10.55" height="7.63" rx="1.97" ry="1.97"/>
+    <rect class="cls-2" x="33.81" y="7.2" width="6.39" height="5" rx="1.97" ry="1.97"/>
+    <rect class="cls-2" x="13.9" y="6.66" width="9.36" height="5.05" rx="1.97" ry="1.97"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51.67 53.55">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #231815;
+      }
+
+      .cls-2 {
+        font-family: HiraKakuStd-W8-83pv-RKSJ-H, 'Hiragino Kaku Gothic Std';
+        font-size: 12px;
+      }
+
+      .cls-3 {
+        fill: #84d0f2;
+      }
+    </style>
+  </defs>
+  <g>
+    <rect class="cls-1" x="5.44" y="3.56" width="8.56" height="32.01"/>
+    <rect class="cls-1" x="37.69" y="3.56" width="8.56" height="32.01"/>
+    <rect class="cls-1" x="21.94" y="19.06" width="8.56" height="24.46" transform="translate(57.51 5.07) rotate(90)"/>
+    <rect class="cls-1" x="21.56" y="-4.39" width="8.56" height="24.46" transform="translate(33.68 -18) rotate(90)"/>
+    <path class="cls-3" d="M13.99,16.04s4-2.67,7.26,0,7.72,0,7.72,0c0,0,4.85-2.77,8.71,0v10.97H13.99v-10.97Z"/>
+  </g>
+  <text class="cls-2" transform="translate(15.53 49.11) scale(.89 1)"><tspan x="0" y="0">暗渠</tspan></text>
+</svg>

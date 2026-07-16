@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51.67 53.55">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e83818;
+      }
+
+      .cls-2, .cls-3 {
+        fill: #231815;
+      }
+
+      .cls-3 {
+        font-family: HiraKakuStd-W8-83pv-RKSJ-H, 'Hiragino Kaku Gothic Std';
+        font-size: 12px;
+      }
+
+      .cls-4 {
+        fill: #84d0f2;
+      }
+    </style>
+  </defs>
+  <text class="cls-3" transform="translate(9.03 47.18) scale(.89 1)"><tspan x="0" y="0">池＋魚</tspan></text>
+  <g>
+    <rect class="cls-2" x="2.54" y="7.13" width="45.82" height="24.46"/>
+    <rect class="cls-4" x="7.11" y="11.16" width="36.94" height="15.61"/>
+    <polygon class="cls-1" points="13.79 15.25 12.25 15.74 11.7 17.31 13.43 16.79 13.79 15.25"/>
+    <polygon class="cls-1" points="13.79 15.25 13.75 14.45 14.76 15.33 13.79 15.25"/>
+    <polygon class="cls-1" points="27.32 17.44 28.07 16 27.35 14.5 26.5 16.09 27.32 17.44"/>
+    <polygon class="cls-1" points="27.32 17.44 27.91 17.98 26.59 18.07 27.32 17.44"/>
+    <polygon class="cls-1" points="35.34 24.38 36.95 24.24 37.83 22.82 36.03 22.96 35.34 24.38"/>
+    <polygon class="cls-1" points="35.34 24.38 35.2 25.17 34.41 24.1 35.34 24.38"/>
+    <polygon class="cls-1" points="21.07 22.98 19.62 21.53 17.53 21.84 19.13 23.47 21.07 22.98"/>
+    <polygon class="cls-1" points="21.07 22.98 21.95 22.47 21.55 24.11 21.07 22.98"/>
+    <polygon class="cls-1" points="40.72 16.17 38.79 14.17 36.12 14.48 38.26 16.74 40.72 16.17"/>
+    <polygon class="cls-1" points="40.72 16.17 41.82 15.53 41.39 17.7 40.72 16.17"/>
+    <polygon class="cls-1" points="9.43 24.66 12.01 23.61 12.72 21.03 9.83 22.16 9.43 24.66"/>
+    <polygon class="cls-1" points="9.43 24.66 9.61 25.92 7.76 24.7 9.43 24.66"/>
+  </g>
+</svg>

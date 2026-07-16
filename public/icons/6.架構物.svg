@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51.67 53.55">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #231815;
+      }
+
+      .cls-2 {
+        font-family: HiraKakuStd-W8-83pv-RKSJ-H, 'Hiragino Kaku Gothic Std';
+        font-size: 12px;
+      }
+
+      .cls-3 {
+        fill: #84d0f2;
+      }
+    </style>
+  </defs>
+  <g>
+    <g>
+      <rect class="cls-1" x="5.43" y="6.69" width="8.56" height="27.73"/>
+      <rect class="cls-1" x="37.68" y="6.69" width="8.56" height="27.73"/>
+      <rect class="cls-1" x="21.94" y="17.91" width="8.56" height="24.46" transform="translate(56.36 3.92) rotate(90)"/>
+      <path class="cls-3" d="M13.99,14.89s4-2.67,7.26,0,7.72,0,7.72,0c0,0,4.85-2.77,8.71,0v10.97H13.99v-10.97Z"/>
+    </g>
+    <polyline class="cls-1" points="9.71 6.69 9.71 4.11 41.96 4.11 41.96 6.69"/>
+  </g>
+  <text class="cls-2" transform="translate(9.71 49.44) scale(.89 1)"><tspan x="0" y="0">架構物</tspan></text>
+</svg>

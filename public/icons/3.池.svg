@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51.67 53.55">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #231815;
+      }
+
+      .cls-2 {
+        font-family: HiraKakuStd-W8-83pv-RKSJ-H, 'Hiragino Kaku Gothic Std';
+        font-size: 12px;
+      }
+
+      .cls-3 {
+        fill: #84d0f2;
+      }
+    </style>
+  </defs>
+  <g>
+    <rect class="cls-1" x="2.93" y="7.52" width="45.82" height="24.46"/>
+    <rect class="cls-3" x="7.49" y="11.55" width="36.94" height="15.61"/>
+  </g>
+  <text class="cls-2" transform="translate(20.53 46.64) scale(.89 1)"><tspan x="0" y="0">池</tspan></text>
+</svg>
